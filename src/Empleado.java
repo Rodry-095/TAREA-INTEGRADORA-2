@@ -14,6 +14,11 @@ public class Empleado {
         this.correo = correo;
     }
 
+    //GETS
+    public String getCedula(){
+        return cedula;
+    }
+
     //Metodo normal para mostrar la informacion
     public void mostrarInfo(){
         System.out.println("Nombre del paciente: " + nombre);
